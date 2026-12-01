@@ -15,16 +15,25 @@
 
 <style>
         body {
-            margin-top: 50px;
-            background-image: url(https://i.pinimg.com/1200x/59/c0/42/59c042ba3777ccd5f741bb6fdd926b68.jpg);
-            background-size: cover;
+        margin-top: 0;
+        background-image: url(https://i.pinimg.com/1200x/59/c0/42/59c042ba3777ccd5f741bb6fdd926b68.jpg);
+        background-size: cover;
+        }
+
+        #main-navbar {
+            position: sticky;
+            top: 0;
+            z-index: 1030;
+            background-color: rgba(255, 246, 223, 0.95);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
         }
 
         h1 {
-            padding-top: 50px;
+            margin-top: 80px;
             text-align: center;
             font-family: 'Alata', sans-serif;
-            color: #1f2e12; 
+            font-size: 50px; 
+            font-weight: bold;
         }
 
         .nav-item {
@@ -46,12 +55,6 @@
             padding: 8px 16px;
         }
 
-        #main-navbar {
-            position: sticky;
-            background-color: rgba(255, 246, 223, 0.95);
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-        }
-
         #btn {
                 background-color: #dfaeae;
                 font-family: 'Alata', sans-serif;
@@ -60,19 +63,19 @@
             }
 
         .container {
-            margin-top: 50px;
-            padding-top: 20px;
-            padding-bottom: 10px;
-            border-radius: 10px;
-            justify-content: center;
-            align-items: center;
-            background: #ffcfdec8;
-            box-shadow: 0 6px 18px rgba(208, 148, 164, 0.812);
-            font-family: Alata;
-        }
+                margin-top: 50px;
+                padding-top: 20px;
+                padding-bottom: 10px;
+                border-radius: 10px;
+                justify-content: center;
+                align-items: center;
+                background: #ffcfdec8;
+                font-family: Alata;
+            }
     </style>
 </head>
-<nav class="navbar navbar-expand-lg" id="main-navbar">
+<body>
+    <nav class="navbar navbar-expand-lg" id="main-navbar">
         <div class="container-fluid">
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
                 <span class="navbar-toggler-icon"></span>
@@ -87,14 +90,17 @@
             </div>
         </div>
     </nav>
-<body>
+
     <h1>✨ Meet the Creator ✨</h1>
     <div class="container text-center">
-    <div id="welcome"></div>
-    <a class="img-fluid" href="#"><img src="Q2Proj_Photo.png" alt="" style="width: 250px; height: 250px;"></a>
-    <br>
-    <br>
-    <p>Hi there! 👋 I am Ysabel Valerio of Grade 10-Jade, and I am very glad to share my works from the 2nd Quarter with you! Now, a little bit about me. I love to listen to OPM songs 🎧, watch musicals 🎭, write poems ✍️, and play the guitar 🎸. Apart from this, I aspire to help change the world and become a better version of my self while I am at it.</p>
-    <p>Thank you for being here! Remember: "Sa nag-iisang mundo — may tayo." 🫶</p>
+        <div id="welcome"></div>
+        <a class="img-fluid" href="#"><img src="Q2Proj_Photo.png" alt="" style="width: 250px; height: 250px;"></a>
+        <br>
+        <br>
+        <p>Hi there! 👋 I am Ysabel Valerio of Grade 10-Jade, and I am very glad to share my works from the 2nd Quarter with you! Now, a little bit about me. I love to listen to OPM songs 🎧, watch musicals 🎭, write poems ✍️, and play the guitar 🎸. Apart from this, I aspire to help change the world and become a better version of my self while I am at it.</p>
+        <p>Thank you for being here! Remember: "Sa nag-iisang mundo — may tayo." 🫶</p>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

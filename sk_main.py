@@ -25,8 +25,8 @@ def show_element(e):
     document.getElementById("output1").innerHTML = "" 
   
     # Gets the input element and extract its value (.strip() removes accidental spaces)
-    input_box = document.getElementById("elements")
-    element = input_box.value.strip()
+    input_box = document.getElementById("elements").value.title()
+    element = input_box.strip()
     
     # Uses elements.get() with a default fallback tuple
     default_val = ("Information not found.", "Atomic Number not found.", "Atomic Mass not found.")

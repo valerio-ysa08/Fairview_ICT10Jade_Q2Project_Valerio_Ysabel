@@ -8,6 +8,13 @@ def nameChecker (e):
     fname = (document.getElementById("fname").value)
     lname = (document.getElementById("lname").value)
 
+# Gets the input fname and lname and extract its value (.strip() removes accidental spaces)
+    input_box1 = document.getElementById("fname").value.title()
+    fname = input_box1.strip()
+
+    input_box2 = document.getElementById("lname").value.title()
+    lname = input_box2.strip()
+
 # Variable using concatenation for the name the user will input to appear
     name = fname + " " + lname
 
