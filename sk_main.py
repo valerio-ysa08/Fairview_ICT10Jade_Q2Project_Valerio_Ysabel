@@ -24,7 +24,7 @@ def show_element(e):
     # Clears the output box first
     document.getElementById("output1").innerHTML = "" 
   
-    # Gets the input element and extract its value (.strip() removes accidental spaces)
+    # Gets the input element and extract its value (.strip() removes accidental spaces, while .title() changes a lowecase letter to uppercase)
     input_box = document.getElementById("elements").value.title()
     element = input_box.strip()
     
