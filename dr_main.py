@@ -1,7 +1,5 @@
 from pyscript import display, document
 
-    
-
 def bagongM(e):
     document.getElementById('output1').innerHTML = ""
     group1 = {"Joy Manawari", "Hector Samala", "Emman Azarcon", "Anthony Cruz"}
@@ -14,7 +12,6 @@ def bagongM(e):
     lname = document.getElementById("lname").value
 
     # Assigns the value to set variables
-
     input_member = fname + " " + lname
 
     new_member = {input_member}
@@ -23,7 +20,6 @@ def bagongM(e):
     member_list = "<br>".join(sorted(all_members))
 
     total_members = len(group1 | group2 | group3 | group4 | new_member)
-
 
     # Display
     document.getElementById('output1').innerHTML = f'Lahat ng Miyembro: <br> {member_list}'
